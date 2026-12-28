@@ -1,175 +1,112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sinftool — интернет-магазин · Катя Расторгуева</title>
+  <title>Sinftool — интернет-магазин металлорежущего оборудования · Катя Расторгуева</title>
   <meta name="description" content="Кейс: интернет-магазин металлорежущего оборудования Sinftool, спроектированный с нуля.">
-  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/favicon/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Manrope:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" sizes="180x180">
 </head>
-<body class="page-case">
-  <header class="header">
-    <div class="container header__inner">
-      <a class="profile" href="index.html">
-        <img class="profile__avatar" src="assets/img/avatar.png" width="40" height="40" alt="">
-        <span class="profile__name">Катя Расторгуева</span>
-      </a>
+<body class="case-page" id="top">
+  <main class="pc">
+    <header class="pc-head">
+      <p class="pc-eyebrow">Sinftool • E-commerce • B2B • UX/UI-дизайнер • 2026</p>
+      <h1 class="pc-title reveal">Интернет-магазин Sinftool</h1>
+    </header>
 
-      <div class="header__actions">
-        <nav class="menu" id="site-menu" aria-label="Основное меню">
-          <a class="menu__link is-active" href="#projects" data-section="projects">Проекты</a>
-          <a class="menu__link" href="#concepts" data-section="concepts">Концепты</a>
-          <img class="menu__divider" src="assets/icons/divider.svg" width="28" height="1" alt="">
-          <a class="menu__link menu__link--ext" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">
-            Telegram <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-          <a class="menu__link menu__link--ext" href="https://tomsk.hh.ru/resume/f0d37228ff0dd548300039ed1f62696d5a6b4d?hhtmFrom=profile" target="_blank" rel="noopener">
-            HeadHunter <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-          <button class="menu__link menu__link--ext" type="button" data-copy-email="r.ekaterina2415@gmail.com" aria-label="Скопировать email">
-            Email <img src="assets/icons/mail.svg" width="16" height="16" alt="">
-          </button>
-        </nav>
+    <img class="pc-img reveal" src="assets/img/card-4-cover.webp" width="1500" height="1000" alt="Макет интернет-магазина Sinftool">
 
-        <a class="button" href="assets/rastorgueva-ekaterina-cv.pdf" target="_blank" rel="noopener">
-          Резюме <img class="button__icon" src="assets/icons/arrow-white.svg" width="16" height="16" alt="">
-        </a>
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">Вкратце</h2></div>
+      <div class="pc-body"><p>Спроектировала с&nbsp;нуля структуру и&nbsp;интерфейс интернет-магазина из&nbsp;30+ страниц: от&nbsp;поиска оборудования до&nbsp;оформления заказа. Подготовила три адаптивные версии и&nbsp;UI-kit.</p></div>
+    </section>
 
-        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
-          <span class="burger__line"></span>
-          <span class="burger__line"></span>
-        </button>
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">О проекте</h2></div>
+      <div class="pc-body">
+        <div class="pc-item"><h3 class="pc-label">Контекст</h3><p>Компания по&nbsp;продаже металлорежущего оборудования и&nbsp;комплектующих для&nbsp;станков с&nbsp;прямыми поставками от&nbsp;производителей.</p><p>Компании требовался собственный интернет-магазин, спроектированный с&nbsp;нуля под&nbsp;широкий ассортимент для&nbsp;частных покупателей и&nbsp;малого и&nbsp;среднего бизнеса.</p></div>
+        <div class="pc-item"><h3 class="pc-label">Проблема</h3><p>На&nbsp;основе анализа данных и&nbsp;обратной связи от&nbsp;пользователей я&nbsp;выявила ключевые проблемы:</p>
+          <ul>
+            <li>покупатели не&nbsp;находят нужное оборудование из-за слабой навигации;</li>
+            <li>отсутствует фильтр по&nbsp;параметрам, поиск занимает много времени;</li>
+            <li>нет сравнения товаров, клиенты не&nbsp;могут принять решение;</li>
+            <li>старый сайт не&nbsp;адаптирован под&nbsp;мобильные устройства.</li>
+          </ul>
+        </div>
+        <div class="pc-item"><h3 class="pc-label">Задача</h3><p>Спроектировать с&nbsp;нуля структуру и&nbsp;интерфейс интернет-магазина из&nbsp;30+ страниц, выстроить путь покупателя от&nbsp;поиска товара до&nbsp;оформления заказа и&nbsp;подготовить макеты к&nbsp;передаче в&nbsp;разработку.</p></div>
       </div>
-    </div>
-  </header>
+    </section>
 
-  <main class="container case-page">
-    <div class="case-hero">
-      <a class="case case--detail" href="case-sinftool.html">
-        <div class="case__image">
-          <img class="case__cover" src="assets/img/card-4-cover.webp" alt="Макет интернет-магазина Sinftool">
-        </div>
-      </a>
-      <a class="case-hero__back" href="index.html#projects" aria-label="Назад к проектам">
-        <img src="assets/icons/arrow-left.svg" width="24" height="24" alt="">
-        <img class="case-hero__corner case-hero__corner--top" src="assets/icons/corner.svg" width="12" height="12" alt="">
-        <img class="case-hero__corner case-hero__corner--right" src="assets/icons/corner.svg" width="12" height="12" alt="">
-      </a>
-    </div>
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">Интернет-магазин</h2></div>
+      <div class="pc-body"><p>Проект с&nbsp;нуля: от&nbsp;вайрфреймов и&nbsp;структуры до&nbsp;дизайн-концепции, десктопной и&nbsp;адаптивных версий.</p></div>
+    </section>
 
-    <section class="case-row case-row--intro">
-      <div class="case-row__aside reveal">
-        <p class="case__tags"><span>E-commerce</span><span>B2C</span><span>B2B</span><span>Web</span><span>2026</span></p>
-        <h1 class="case-intro__title">Sinftool</h1>
-      </div>
-      <div class="case-row__body reveal" style="--delay: 120ms">
-        <div class="case-block">
-          <h3>Контекст</h3>
-          <div class="case-text">
-            <p>Компания по продаже металлорежущего оборудования и комплектующих для станков с прямыми поставками от производителей.</p>
-            <p>Компании требовался собственный интернет-магазин, спроектированный с нуля под широкий ассортимент для частных покупателей и малый/средний бизнес.</p>
-          </div>
-        </div>
-        <div class="case-block">
-          <h3>Проблема</h3>
-          <div class="case-text">
-            <p>На основе анализа данных и обратной связи от пользователей я выявила ключевые проблемы:</p>
-            <ul class="case-problems">
-              <li>Покупатели не находят нужное оборудование из-за слабой навигации</li>
-              <li>Отсутствует фильтр по параметрам, поиск занимает много времени</li>
-              <li>Нет сравнения товаров, клиенты не могут принять решение</li>
-              <li>Старый сайт не адаптирован под мобильные устройства</li>
-            </ul>
-          </div>
-        </div>
-        <div class="case-block">
-          <h3>Задача</h3>
-          <div class="case-text">
-            <p>Спроектировать с нуля структуру и интерфейс интернет-магазина из 30+ страниц, выстроить путь покупателя от поиска товара до оформления заказа и подготовить макеты к передаче в разработку.</p>
-          </div>
+    <button class="case-shot pc-img reveal" type="button" data-lightbox>
+      <img class="image-3-2" src="assets/case-3/shop-1.webp" width="1200" height="943" alt="Главная страница интернет-магазина Sinftool" loading="lazy">
+    </button>
+
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h3 class="pc-h3">Процесс</h3></div>
+      <div class="pc-body">
+        <div class="pc-item">
+          <p>Работа над&nbsp;проектом началась с&nbsp;брифинга, на&nbsp;котором уточнила задачи и&nbsp;требования заказчика. На&nbsp;первом этапе разработала вайрфреймы всех страниц и&nbsp;после внесения правок согласовала с&nbsp;заказчиком структуру сайта.</p>
+          <p>Следующим этапом стала разработка дизайн-концепции. На&nbsp;встрече представила референсы и&nbsp;уточнила требования заказчика к&nbsp;визуальному стилю, после чего подготовила несколько ключевых страниц для&nbsp;согласования концепции.</p>
+          <p>После её&nbsp;утверждения спроектировала остальные страницы, согласовала десктопную версию и&nbsp;адаптировала макеты под&nbsp;ноутбуки и&nbsp;мобильные устройства. По&nbsp;итогам финального согласования передала макеты в&nbsp;разработку.</p>
         </div>
       </div>
     </section>
 
-    <section class="case-row">
-      <div class="case-row__aside reveal">
-        <h2 class="case-row__title">Интернет-магазин</h2>
-      </div>
-      <div class="case-gallery">
-        <button class="case-shot case-shot--wide reveal" type="button" data-lightbox style="--ratio: 1200 / 943">
-          <img class="image-3-2" src="assets/case-3/shop-1.webp" width="1200" height="943" alt="" loading="lazy">
-        </button>
-      </div>
-      <div class="case-row__body reveal" style="--delay: 120ms">
-        <div class="case-block">
-          <h3>Процесс</h3>
-          <div class="case-text">
-            <p>Работа над проектом началась с брифинга, на котором уточнила задачи и требования заказчика. На первом этапе разработала вайрфреймы всех страниц и после внесения правок согласовала с заказчиком структуру сайта. Следующим этапом стала разработка дизайн-концепции. На встрече представила референсы и уточнила требования заказчика к визуальному стилю, после чего подготовила несколько ключевых страниц для согласования концепции. После её утверждения спроектировала остальные страницы, согласовала десктопную версию и адаптировала макеты под ноутбуки и мобильные устройства. По итогам финального согласования передала макеты в разработку.</p>
-          </div>
-        </div>
-        <div class="case-gallery__pair">
-          <button class="case-shot reveal" type="button" data-lightbox>
-            <img src="assets/case-3/shop-2.webp" width="590" height="590" alt="" loading="lazy">
-          </button>
-          <button class="case-shot reveal" type="button" data-lightbox style="--delay: 120ms">
-            <img src="assets/case-3/shop-3.webp" width="590" height="590" alt="" loading="lazy">
-          </button>
+    <button class="case-shot pc-img reveal" type="button" data-lightbox>
+      <img class="image-3-2" src="assets/case-3/shop-4.webp" width="1200" height="943" alt="Страницы новостей и корзины Sinftool" loading="lazy">
+    </button>
+
+    <div class="pc-pair reveal">
+      <button class="case-shot pc-img" type="button" data-lightbox><img src="assets/case-3/shop-2.webp" width="590" height="590" alt="Страница каталога Sinftool" loading="lazy"></button>
+      <button class="case-shot pc-img" type="button" data-lightbox><img src="assets/case-3/shop-3.webp" width="590" height="590" alt="Страница товара Sinftool" loading="lazy"></button>
+    </div>
+
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">Результат</h2></div>
+      <div class="pc-body">
+        <div class="pc-stats">
+          <div class="pc-card"><span class="pc-stat">30+</span><span class="pc-stat-cap">страниц спроектировано</span></div>
+          <div class="pc-card"><span class="pc-stat">3</span><span class="pc-stat-cap">адаптивные версии</span></div>
+          <div class="pc-card"><span class="pc-stat">2 месяца</span><span class="pc-stat-cap">сдали проект в&nbsp;согласованные сроки</span></div>
+          <div class="pc-card"><span class="pc-stat">UI-kit</span><span class="pc-stat-cap">единая дизайн-концепция</span></div>
         </div>
       </div>
     </section>
 
-    <div class="achievements">
-      <div class="achievements__item">
-        <p class="achievements__value">30+</p>
-        <p class="achievements__desc">страниц спроектировано</p>
-      </div>
-      <div class="achievements__item">
-        <p class="achievements__value">3</p>
-        <p class="achievements__desc">адаптивных версии</p>
-      </div>
-      <div class="achievements__item">
-        <p class="achievements__value">2 месяца</p>
-        <p class="achievements__desc">сдали проект в согласованные сроки</p>
-      </div>
-      <div class="achievements__item">
-        <p class="achievements__value">UI-kit</p>
-        <p class="achievements__desc">единая дизайн-концепция</p>
-      </div>
-    </div>
-
+    <a class="pc-next" href="case-new-school.html">
+      <span class="pc-head">
+        <span class="pc-next-top"><span class="pc-next-kicker">Следующий кейс</span><span class="pc-eyebrow">Новая Школа • EdTech • B2C • 2025</span></span>
+        <span class="pc-title">Личный кабинет ученика и&nbsp;родителя<svg class="icon pc-next-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </span>
+      <span class="pc-next-peek pc-cmp" aria-hidden="true">
+        <img class="cmp-after" src="assets/img/card-1-cover.webp" width="1500" height="1000" loading="lazy" alt="">
+      </span>
+    </a>
   </main>
 
-  <footer class="footer container" id="contacts">
-    <div class="contact reveal">
-      <div class="contact__intro">
-        <h2 class="contact__title">Открыта к сотрудничеству <span>и буду рада пообщаться</span></h2>
-      </div>
-
-      <ul class="contact__list">
-        <li>
-          <a class="contact__link" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">
-            Telegram <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-        </li>
-        <li>
-          <a class="contact__link" href="https://tomsk.hh.ru/resume/f0d37228ff0dd548300039ed1f62696d5a6b4d?hhtmFrom=profile" target="_blank" rel="noopener">
-            HeadHunter <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-        </li>
-        <li>
-          <button class="contact__link" type="button" data-copy-email="r.ekaterina2415@gmail.com" aria-label="Скопировать email">
-            Email <img src="assets/icons/mail.svg" width="16" height="16" alt="">
-          </button>
-        </li>
-      </ul>
+  <nav class="contact-bar contact-bar--home" aria-label="Навигация и контакты">
+    <a class="bar-btn" href="index.html#works-title" aria-label="Назад на главную"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></a>
+    <div class="nav-pill">
+      <a class="nav-opt" href="index.html#works-title">Проекты</a>
+      <a class="nav-opt" href="index.html#career-title">Опыт</a>
+      <a class="nav-opt" href="index.html#about-title">Обо мне</a>
+      <a href="assets/rastorgueva-ekaterina-cv.pdf" target="_blank" rel="noopener">CV</a>
     </div>
-  </footer>
+    <a class="nav-cta" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">Telegram</a>
+  </nav>
 
   <dialog class="lightbox" aria-label="Просмотр изображения">
     <button class="lightbox__close" type="button" aria-label="Закрыть">
@@ -178,22 +115,6 @@
       </svg>
     </button>
     <img class="lightbox__image" src="" alt="">
-    <p class="lightbox__caption"></p>
   </dialog>
-
-  <div class="toast" role="status" aria-live="polite">
-    <svg class="toast__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <circle cx="10" cy="10" r="9" fill="#07BEB8"/>
-      <path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="toast__text">Email скопирован</span>
-    <button class="toast__close" type="button" aria-label="Закрыть уведомление">
-      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-      </svg>
-    </button>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>

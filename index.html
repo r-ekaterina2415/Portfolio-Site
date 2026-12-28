@@ -1,145 +1,226 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Катя Расторгуева — UX/UI дизайнер</title>
-  <meta name="description" content="Портфолио UX/UI дизайнера: проекты, концепты и опыт.">
-  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/favicon/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <title>Катя Расторгуева — UX/UI-дизайнер</title>
+  <meta name="description" content="UX/UI-дизайнер с 2+ годами опыта: сайты, веб- и мобильные приложения для B2C и B2B.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Manrope:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/avatar.png" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" sizes="180x180">
 </head>
-<body class="page-home">
-  <header class="header">
-    <div class="container header__inner">
-      <a class="profile" href="#top">
-        <img class="profile__avatar" src="assets/img/avatar.png" width="40" height="40" alt="">
-        <span class="profile__name">Катя Расторгуева</span>
-      </a>
-
-      <div class="header__actions">
-        <nav class="menu" id="site-menu" aria-label="Основное меню">
-          <a class="menu__link is-active" href="#projects" data-section="projects">Проекты</a>
-          <a class="menu__link" href="#concepts" data-section="concepts">Концепты</a>
-          <img class="menu__divider" src="assets/icons/divider.svg" width="28" height="1" alt="">
-          <a class="menu__link menu__link--ext" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">
-            Telegram <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-          <a class="menu__link menu__link--ext" href="https://tomsk.hh.ru/resume/f0d37228ff0dd548300039ed1f62696d5a6b4d?hhtmFrom=profile" target="_blank" rel="noopener">
-            HeadHunter <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-          <button class="menu__link menu__link--ext" type="button" data-copy-email="r.ekaterina2415@gmail.com" aria-label="Скопировать email">
-            Email <img src="assets/icons/mail.svg" width="16" height="16" alt="">
-          </button>
-        </nav>
-
-        <a class="button" href="assets/rastorgueva-ekaterina-cv.pdf" target="_blank" rel="noopener">
-          Резюме <img class="button__icon" src="assets/icons/arrow-white.svg" width="16" height="16" alt="">
-        </a>
-
-        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
-          <span class="burger__line"></span>
-          <span class="burger__line"></span>
+<body id="top">
+  <!-- загрузка: аватар на тёмном фоне, под ним проценты; прячет script.js, когда страница загрузилась.
+       Без JS прячется сам через 3 секунды (анимация в styles.css) -->
+  <div class="loader" aria-hidden="true">
+    <img class="loader-cat" src="assets/img/avatar.png" fetchpriority="high" width="160" height="160" alt="">
+    <span class="loader-pct">0%</span>
+  </div>
+  <main>
+    <section class="hero">
+      <!-- фото и статус «Открыта к предложениям» под ним -->
+      <div class="hero-top reveal">
+        <button class="hero-photo" type="button" aria-expanded="false" aria-controls="hero-hi">
+          <img src="assets/img/avatar.png" width="400" height="400" alt="Катя Расторгуева">
+          <span class="hero-hi" id="hero-hi" aria-hidden="false">Привет! Я Катя <span class="wave" aria-hidden="true">👋</span></span>
         </button>
       </div>
-    </div>
-  </header>
-
-  <main id="top" class="container">
-    <section class="hello">
-      <h1 class="hello__title">
-        <span class="line"><span class="line__inner">UX/UI-дизайнер <span class="hello__accent">с 2+ годами опыта</span></span></span>
-        <span class="line"><span class="line__inner">проектирую интерфейсы для B2C и B2B</span></span>
-      </h1>
-      <p class="hello__text reveal" style="--delay: 450ms">
-        Специализируюсь на сложных цифровых продуктах для web и mobile
-      </p>
+      <!-- за текстом мягкая подложка, чтобы точки не мешали читать -->
+      <div class="hero-text">
+      <h1 class="hero-name reveal">UX/UI-дизайнер с&nbsp;2+&nbsp;годами опыта в&nbsp;B2C и&nbsp;B2B</h1>
+      <p class="hero-role reveal">Проектирую сложные интерфейсы <span class="nowrap">для web и&nbsp;mobile</span></p>
+      <ul class="hero-tags reveal" aria-label="Опыт и специализации" style="--d: 120ms">
+        <li>2+ года опыта</li>
+        <li>E-commerce</li>
+        <li>EdTech</li>
+        <li>Работаю с AI</li>
+      </ul>
+      <div class="hero-actions reveal">
+        <a class="btn-pill btn-pill--dark" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">Написать в&nbsp;Telegram</a>
+        <a class="btn-pill" href="assets/rastorgueva-ekaterina-cv.pdf" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Резюме</a>
+      </div>
+      </div>
     </section>
 
-    <section id="projects" class="section" aria-label="Проекты">
-      <div class="projects">
+    <section class="section" aria-labelledby="works-title">
+      <h2 class="section-title reveal" id="works-title">Проекты</h2>
+      <!-- карточка кейса: название и описание «Что сделала», снизу обложка -->
+      <div class="cases" data-stagger>
         <a class="case reveal" href="case-new-school.html">
-          <div class="case__image">
-            <img class="case__cover" src="assets/img/card-1-cover.webp" width="1500" height="1000" alt="Макет личного кабинета Новой школы" loading="lazy">
+          <div class="case-info">
+            <h3 class="case-title">Личный кабинет ученика и&nbsp;родителя</h3>
+            <p class="case-text">Спроектировала главную страницу ученика и&nbsp;запустила с нуля личный кабинет родителя для онлайн-платформы подготовки к ЕГЭ.</p>
+            <p class="case-meta">Новая Школа · EdTech · B2C · 2025</p>
           </div>
-          <div class="case__info">
-            <p class="case__tags"><span>EdTech</span><span>B2C</span><span>Web</span><span>2025</span></p>
-            <h3 class="case__title">Личный кабинет ученика и родителя</h3>
-            <p class="case__text">Редизайн страниц для онлайн-платформы подготовки к ЕГЭ и ОГЭ.</p>
-          </div>
-        </a>
-
-        <a class="case reveal" href="case-minidino.html" style="--delay: 120ms">
-          <div class="case__image">
-            <img class="case__cover" src="assets/img/card-2-cover.webp" width="1500" height="1000" alt="Макет карточки товара Minidino" loading="lazy">
-          </div>
-          <div class="case__info">
-            <p class="case__tags"><span>E-commerce</span><span>B2C</span><span>Web</span><span>Mobile</span><span>2025</span></p>
-            <h3 class="case__title">Каталог и детальная страница товара</h3>
-            <p class="case__text">Редизайн страниц для интернет-магазина детской одежды.</p>
+          <div class="case-cover">
+            <img src="assets/img/card-1-cover.webp" width="960" height="540" alt="Макет личного кабинета Новой школы">
           </div>
         </a>
 
-        <a class="case reveal" href="case-iasmos.html" style="--case-bg: #d3e5fa; --mock-w: 180.17%; --mock-h: 101.08%; --mock-l: -28.03%; --mock-t: -1.08%">
-          <div class="case__image">
-            <div class="case__cover">
-              <img src="assets/img/card-3-cover.webp" alt="Макет CRM Iasmos" loading="lazy">
-            </div>
+        <a class="case reveal" href="case-minidino.html">
+          <div class="case-info">
+            <h3 class="case-title">Каталог и&nbsp;детальная страница товара</h3>
+            <p class="case-text">Провела редизайн каталога сайта и мобильного приложения для интернет-магазина детской одежды.</p>
+            <p class="case-meta">Minidino · E-commerce · B2C · 2025</p>
           </div>
-          <div class="case__info">
-            <p class="case__tags"><span>E-commerce</span><span>B2B</span><span>Web</span><span>2026</span></p>
-            <h3 class="case__title">CRM для менеджеров</h3>
-            <p class="case__text">Веб-приложение с нуля для французской парфюмерной компании.</p>
+          <div class="case-cover">
+            <img src="assets/img/card-2-cover.webp" width="960" height="540" alt="Макет карточки товара Minidino">
+          </div>
+        </a>
+
+        <a class="case case--wide reveal" href="case-iasmos.html">
+          <div class="case-info">
+            <h3 class="case-title">CRM для менеджеров</h3>
+            <p class="case-text">Спроектировала с&nbsp;нуля CRM для менеджеров и&nbsp;клиентов: 20+ экранов, три роли доступа, чат и&nbsp;таймлайн проекта</p>
+            <p class="case-meta">IASMOS · E-commerce · B2B · 2026</p>
+          </div>
+          <div class="case-cover">
+            <img src="assets/img/card-3-cover.webp" width="960" height="640" loading="lazy" alt="Макет CRM Iasmos">
           </div>
         </a>
       </div>
     </section>
 
-    <section id="concepts" class="section">
-      <h2 class="section__title reveal">Концепты</h2>
-      <div class="concepts__track">
-        <figure class="concept">
-          <button class="concept__image" type="button" aria-label="Открыть: Образовательная онлайн-платформа. Главная"><img src="assets/img/concept-1.webp" alt="" loading="lazy"></button>
+    <section class="section" aria-labelledby="career-title">
+      <h2 class="section-title reveal" id="career-title">Опыт</h2>
+      <!-- строка раскрывается по клику, внутри строки из CV и ссылка на кейс; открыта одна за раз (script.js) -->
+      <ol class="jobs" data-stagger>
+        <li class="job reveal is-open">
+          <button class="job-head" type="button" aria-expanded="true" aria-controls="job-1">
+            <span class="job-main">
+              <span class="job-company">Sibcode</span>
+              <span class="job-role">UX/UI-дизайнер</span>
+            </span>
+            <span class="job-years">2025–2026<span class="job-plus" aria-hidden="true"></span></span>
+          </button>
+          <div class="job-fold" id="job-1">
+            <div class="job-details">
+              <ul class="job-points">
+                <li>Спроектировала с&nbsp;нуля 12+ сайтов, веб- и&nbsp;мобильных приложений для&nbsp;девелопмента, e-commerce, госсектора, промышленности и&nbsp;финансов</li>
+                <li>Разработала wireframe-kit в&nbsp;Figma: время сборки прототипа сократилось на&nbsp;40%, согласование структуры с&nbsp;заказчиками ускорилось</li>
+                <li>Внедрила AI-инструменты в&nbsp;дизайн-процесс: время на&nbsp;рутинные задачи сократилось на&nbsp;30%</li>
+                <li>Наладила передачу макетов в&nbsp;разработку: реализация ускорилась, уточнений стало меньше</li>
+              </ul>
+              <div class="job-cases">
+                <a class="job-case" href="case-iasmos.html">CRM для менеджеров <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="job reveal">
+          <button class="job-head" type="button" aria-expanded="false" aria-controls="job-2">
+            <span class="job-main">
+              <span class="job-company">Minidino</span>
+              <span class="job-role">UX/UI-дизайнер</span>
+            </span>
+            <span class="job-years">2024–2025<span class="job-plus" aria-hidden="true"></span></span>
+          </button>
+          <div class="job-fold" id="job-2">
+            <div class="job-details">
+              <ul class="job-points">
+                <li>Редизайн каталога для сайта и&nbsp;приложения: время поиска товара через фильтры сократилось в&nbsp;2 раза, переходы в&nbsp;карточку выросли на&nbsp;9%</li>
+                <li>Редизайн карточки товара: конверсия в&nbsp;корзину выросла на&nbsp;14%, вопросов о&nbsp;товаре в&nbsp;поддержку стало на&nbsp;12% меньше</li>
+                <li>Собрала масштабируемый UI-kit для сайта и&nbsp;приложения и&nbsp;сопровождала реализацию</li>
+              </ul>
+              <a class="job-case" href="case-minidino.html">Каталог и&nbsp;детальная страница товара <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </div>
+        </li>
+        <li class="job reveal">
+          <button class="job-head" type="button" aria-expanded="false" aria-controls="job-3">
+            <span class="job-main">
+              <span class="job-company">Новая Школа</span>
+              <span class="job-role">Продуктовый дизайнер</span>
+            </span>
+            <span class="job-years">2024–2025<span class="job-plus" aria-hidden="true"></span></span>
+          </button>
+          <div class="job-fold" id="job-3">
+            <div class="job-details">
+              <ul class="job-points">
+                <li>Спроектировала с&nbsp;нуля личный кабинет родителя: команда запустила его за&nbsp;2 месяца, обращения в&nbsp;поддержку сократились на&nbsp;10%</li>
+                <li>Пересобрала главную страницу ученика: возвраты на&nbsp;главную выросли на&nbsp;13% в&nbsp;первый месяц после релиза</li>
+                <li>Обновила страницы курса, урока и&nbsp;проверки домашнего задания, расширила дизайн-систему</li>
+              </ul>
+              <a class="job-case" href="case-new-school.html">Личный кабинет ученика и&nbsp;родителя <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </div>
+        </li>
+        <li class="job reveal">
+          <button class="job-head" type="button" aria-expanded="false" aria-controls="job-4">
+            <span class="job-main">
+              <span class="job-company">Help-group</span>
+              <span class="job-role">Junior web-разработчик</span>
+            </span>
+            <span class="job-years">2021–2024<span class="job-plus" aria-hidden="true"></span></span>
+          </button>
+          <div class="job-fold" id="job-4">
+            <div class="job-details">
+              <ul class="job-points">
+                <li>Поддерживала и&nbsp;развивала сайты на&nbsp;CMS «1С-Битрикс», делала адаптивную вёрстку по&nbsp;макетам Figma</li>
+                <li>Разрабатывала одностраничные лендинги в&nbsp;Tilda</li>
+                <li>Освоила HTML, CSS и&nbsp;базовый JavaScript — понимаю ограничения разработки и&nbsp;учитываю их&nbsp;при&nbsp;проектировании</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Обо мне: четыре фото в ряд, при наведении над фото выпрыгивает бабл с подписью; ниже три строки с подписями слева -->
+    <section class="section about" aria-labelledby="about-title">
+      <h2 class="section-title reveal" id="about-title">Обо мне</h2>
+      <div class="about-photos" data-stagger>
+        <figure class="about-photo reveal" tabindex="0">
+          <img src="assets/img/avatar.png" width="194" height="245" alt="Катя Расторгуева">
+          <figcaption class="about-bubble" aria-hidden="true">Это я</figcaption>
         </figure>
-        <figure class="concept">
-          <button class="concept__image" type="button" aria-label="Открыть: Мобильное приложение с рецептами и трекером приемов пищи"><img src="assets/img/concept-2.webp" alt="" loading="lazy"></button>
+        <figure class="about-photo reveal" tabindex="0">
+          <img src="assets/img/concept-1.webp" width="194" height="245" loading="lazy" alt="Концепт: LMS для университета">
+          <figcaption class="about-bubble" aria-hidden="true">Концепт: LMS для университета</figcaption>
         </figure>
-        <figure class="concept">
-          <button class="concept__image" type="button" aria-label="Открыть: Мобильное приложение для сети кофеен"><img src="assets/img/concept-3.webp" alt="" loading="lazy"></button>
+        <figure class="about-photo reveal" tabindex="0">
+          <img src="assets/img/concept-2.webp" width="194" height="245" loading="lazy" alt="Концепт: приложение с рецептами">
+          <figcaption class="about-bubble" aria-hidden="true">Концепт: приложение с&nbsp;рецептами</figcaption>
         </figure>
+        <figure class="about-photo reveal" tabindex="0">
+          <img src="assets/img/concept-3.webp" width="194" height="245" loading="lazy" alt="Концепт: приложение для сети кофеен">
+          <figcaption class="about-bubble" aria-hidden="true">Концепт: приложение для&nbsp;сети кофеен</figcaption>
+        </figure>
+      </div>
+      <div class="about-rows">
+        <div class="about-row reveal"><h3 class="about-label">Как думаю</h3><p>Мне интересно разбираться, как устроены продукты и&nbsp;процессы, и&nbsp;находить решения, которые упрощают людям работу. Опираюсь на&nbsp;данные: анализирую метрики, обращения в&nbsp;поддержку и&nbsp;интервью, формулирую гипотезы и&nbsp;проверяю их&nbsp;прототипами.</p></div>
+        <div class="about-row reveal"><h3 class="about-label">Что умею</h3><p>Могу взять продукт с&nbsp;нуля и&nbsp;довести его до&nbsp;передачи в&nbsp;разработку: собрать требования, спроектировать сценарии и&nbsp;интерфейсы для web и&nbsp;mobile, собрать UI-kit и&nbsp;проследить за&nbsp;реализацией. Умею работать в&nbsp;команде и&nbsp;защищать решения.</p></div>
+        <div class="about-row reveal"><h3 class="about-label">Чему учусь</h3><p>Учусь на&nbsp;программной инженерии в&nbsp;ТУСУРе и&nbsp;встраиваю AI-инструменты в&nbsp;дизайн-процесс: они сократили время на&nbsp;рутину примерно на&nbsp;30%. До&nbsp;этого получила дизайн-образование в&nbsp;Томском институте бизнеса.</p></div>
       </div>
     </section>
   </main>
 
-  <footer class="footer container" id="contacts">
-    <div class="contact reveal">
-      <div class="contact__intro">
-        <h2 class="contact__title">Открыта к сотрудничеству <span>и буду рада пообщаться</span></h2>
-      </div>
-
-      <ul class="contact__list">
-        <li>
-          <a class="contact__link" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">
-            Telegram <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-        </li>
-        <li>
-          <a class="contact__link" href="https://tomsk.hh.ru/resume/f0d37228ff0dd548300039ed1f62696d5a6b4d?hhtmFrom=profile" target="_blank" rel="noopener">
-            HeadHunter <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-        </li>
-        <li>
-          <button class="contact__link" type="button" data-copy-email="r.ekaterina2415@gmail.com" aria-label="Скопировать email">
-            Email <img src="assets/icons/mail.svg" width="16" height="16" alt="">
-          </button>
-        </li>
-      </ul>
+  <footer class="final">
+    <h2 class="section-title reveal">Открыта к сотрудничеству<span class="final-title-mute">и буду рада пообщаться</span></h2>
+    <div class="final-actions reveal">
+      <a class="btn-pill btn-pill--dark" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">Написать в&nbsp;Telegram</a>
+      <a class="btn-pill" href="mailto:r.ekaterina2415@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Отправить email</a>
+      <a class="btn-pill" href="assets/rastorgueva-ekaterina-cv.pdf" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Скачать CV</a>
     </div>
+    <p class="final-note">© 2026</p>
   </footer>
+  <!-- нижняя навигация: серая плашка «Проекты · Опыт · Обо мне · CV» и светлая кнопка Telegram;
+       на телефоне только CV и Telegram, обе серые. Прячется, когда видны кнопки первого экрана или финала (script.js) -->
+  <nav class="contact-bar contact-bar--home" aria-label="Навигация и контакты">
+    <div class="nav-pill">
+      <a class="nav-opt" href="#works-title">Проекты</a>
+      <a class="nav-opt" href="#career-title">Опыт</a>
+      <a class="nav-opt" href="#about-title">Обо мне</a>
+      <a href="assets/rastorgueva-ekaterina-cv.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+    <a class="nav-cta" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">Telegram</a>
+  </nav>
 
   <dialog class="lightbox" aria-label="Просмотр изображения">
     <button class="lightbox__close" type="button" aria-label="Закрыть">
@@ -148,18 +229,6 @@
       </svg>
     </button>
     <img class="lightbox__image" src="" alt="">
-    <p class="lightbox__caption"></p>
   </dialog>
-
-  <div class="toast" role="status" aria-live="polite">
-    <span class="toast__text">Email скопирован</span>
-    <button class="toast__close" type="button" aria-label="Закрыть уведомление">
-      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-      </svg>
-    </button>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>

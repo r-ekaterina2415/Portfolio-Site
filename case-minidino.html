@@ -1,228 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Minidino — редизайн страниц продаж · Катя Расторгуева</title>
-  <meta name="description" content="Кейс: редизайн каталога и карточки товара интернет-магазина детской одежды Minidino.">
-  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/favicon/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <title>Minidino — каталог и карточка товара · Катя Расторгуева</title>
+  <meta name="description" content="Кейс: редизайн каталога и детальной страницы товара интернет-магазина детской одежды Minidino.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" sizes="180x180">
 </head>
-<body class="page-case page-case--minidino">
-  <header class="header">
-    <div class="container header__inner">
-      <a class="profile" href="index.html">
-        <img class="profile__avatar" src="assets/img/avatar.png" width="40" height="40" alt="">
-        <span class="profile__name">Катя Расторгуева</span>
-      </a>
+<body class="case-page" id="top">
+  <main class="pc">
+    <header class="pc-head">
+      <p class="pc-eyebrow">Minidino • E-commerce • B2C • UX/UI-дизайнер • 2025</p>
+      <h1 class="pc-title reveal">Каталог и&nbsp;детальная страница товара</h1>
+    </header>
 
-      <div class="header__actions">
-        <nav class="menu" id="site-menu" aria-label="Основное меню">
-          <a class="menu__link is-active" href="#projects" data-section="projects">Проекты</a>
-          <a class="menu__link" href="#concepts" data-section="concepts">Концепты</a>
-          <img class="menu__divider" src="assets/icons/divider.svg" width="28" height="1" alt="">
-          <a class="menu__link menu__link--ext" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">
-            Telegram <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-          <a class="menu__link menu__link--ext" href="https://tomsk.hh.ru/resume/f0d37228ff0dd548300039ed1f62696d5a6b4d?hhtmFrom=profile" target="_blank" rel="noopener">
-            HeadHunter <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-          <button class="menu__link menu__link--ext" type="button" data-copy-email="r.ekaterina2415@gmail.com" aria-label="Скопировать email">
-            Email <img src="assets/icons/mail.svg" width="16" height="16" alt="">
-          </button>
-        </nav>
+    <img class="pc-img reveal" src="assets/img/card-2-cover.webp" width="1500" height="1000" alt="Макет карточки товара Minidino">
 
-        <a class="button" href="assets/rastorgueva-ekaterina-cv.pdf" target="_blank" rel="noopener">
-          Резюме <img class="button__icon" src="assets/icons/arrow-white.svg" width="16" height="16" alt="">
-        </a>
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">Вкратце</h2></div>
+      <div class="pc-body"><p>Пересобрала каталог и&nbsp;карточку товара для&nbsp;сайта и&nbsp;мобильного приложения. Время поиска товара через фильтры сократилось в&nbsp;2&nbsp;раза, конверсия в&nbsp;корзину выросла на&nbsp;14%, а&nbsp;вопросов о&nbsp;товаре в&nbsp;поддержку стало на&nbsp;12% меньше.</p></div>
+    </section>
 
-        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
-          <span class="burger__line"></span>
-          <span class="burger__line"></span>
-        </button>
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">О проекте</h2></div>
+      <div class="pc-body">
+        <div class="pc-item"><h3 class="pc-label">Контекст</h3><p>«Минидино» — интернет-магазин детской одежды с&nbsp;розничной сетью из&nbsp;15 магазинов.</p><p>Я&nbsp;работала в&nbsp;роли UX/UI-дизайнера над&nbsp;редизайном каталога и&nbsp;детальной страницы товара для&nbsp;сайта и&nbsp;мобильного приложения.</p></div>
+        <div class="pc-item"><h3 class="pc-label">Проблема</h3><p>Я&nbsp;провела комплексный анализ данных Яндекс.Метрики и&nbsp;обращений в&nbsp;поддержку, чтобы выявить барьеры в&nbsp;воронке продаж:</p>
+          <ul>
+            <li>фильтры открываются широкой панелью поверх каталога и&nbsp;перекрывают товары, пользователь теряет контекст;</li>
+            <li>все фильтры показаны сразу на&nbsp;одном экране без&nbsp;группировки, пользователю сложно найти нужный параметр;</li>
+            <li>14% пользователей открывают фильтры, но&nbsp;не&nbsp;применяют их&nbsp;и&nbsp;закрывают страницу;</li>
+            <li>пользователи не&nbsp;могут сразу добавить товар с&nbsp;нужными параметрами в&nbsp;корзину из&nbsp;каталога;</li>
+            <li>19% пользователей уходят из&nbsp;каталога, не&nbsp;открыв карточку товара;</li>
+            <li>структура карточки товара устарела, необходимая информация о&nbsp;товаре скрыта либо отсутствует.</li>
+          </ul>
+        </div>
+        <div class="pc-item"><h3 class="pc-label">Задача</h3><p>Разработать новую структуру каталога и&nbsp;обновить дизайн детальной страницы товара для&nbsp;сайта и&nbsp;мобильного приложения, а&nbsp;также собрать масштабируемый UI-kit для&nbsp;передачи в&nbsp;разработку.</p></div>
       </div>
-    </div>
-  </header>
+    </section>
 
-  <main class="container case-page">
-    <div class="case-hero">
-      <a class="case case--detail" href="case-minidino.html">
-        <div class="case__image">
-          <img class="case__cover" src="assets/img/card-2-cover.webp" alt="Макет карточки товара Minidino">
-        </div>
-      </a>
-      <a class="case-hero__back" href="index.html#projects" aria-label="Назад к проектам">
-        <img src="assets/icons/arrow-left.svg" width="24" height="24" alt="">
-        <img class="case-hero__corner case-hero__corner--top" src="assets/icons/corner.svg" width="12" height="12" alt="">
-        <img class="case-hero__corner case-hero__corner--right" src="assets/icons/corner.svg" width="12" height="12" alt="">
-      </a>
-    </div>
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">Каталог</h2></div>
+      <div class="pc-body"><p>Каталог должен был помочь быстро сузить выборку и&nbsp;сократить путь до&nbsp;корзины, не&nbsp;заставляя открывать карточку каждого товара.</p></div>
+    </section>
 
-    <section class="case-row case-row--intro">
-      <div class="case-row__aside reveal">
-        <p class="case__tags"><span>E-commerce</span><span>B2C</span><span>Web</span><span>Mobile</span><span>2025</span></p>
-        <h1 class="case-intro__title">Каталог и детальная страница товара</h1>
-      </div>
-      <div class="case-row__body reveal" style="--delay: 120ms">
-        <div class="case-block">
-          <h3>Контекст</h3>
-          <div class="case-text">
-            <p>«Минидино» — интернет-магазин детской одежды с розничной сетью из 15 магазинов.</p>
-            <p>Я работала в роли UX/UI-дизайнера над редизайном каталога и детальной страницы товара для сайта и мобильного приложения.</p>
-          </div>
-        </div>
-        <div class="case-block">
-          <h3>Проблема</h3>
-          <div class="case-text">
-            <p>Я провела комплексный анализ данных Яндекс.Метрики и обращений в поддержку, чтобы выявить барьеры в воронке продаж:</p>
-            <ul class="case-problems">
-              <li>фильтры открываются широкой панелью поверх каталога и перекрывают товары, пользователь теряет контекст;</li>
-              <li>все фильтры показаны сразу на одном экране без группировки, пользователю сложно найти нужный параметр;</li>
-              <li>14% пользователей открывают фильтры, но не применяют их и закрывают страницу;</li>
-              <li>пользователи не могут сразу добавить товар с нужными параметрами в корзину из каталога;</li>
-              <li>19% пользователей уходят из каталога, не открыв карточку товара;</li>
-              <li>структура карточки товара устарела, необходимая информация о товаре скрыта, либо отсутствует.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="case-block">
-          <h3>Задача</h3>
-          <div class="case-text">
-            <p>Моей задачей было разработать новую структуру каталога и обновить дизайн детальной страницы товара для сайта и мобильного приложения, а также собрать масштабируемый UI-kit для передачи в разработку.</p>
-          </div>
+    <button class="case-shot pc-img reveal" type="button" data-lightbox>
+      <img class="image-3-2" src="assets/case-2/catalog-desktop.webp" width="1200" height="943" alt="Каталог Minidino на десктопе" loading="lazy">
+    </button>
+
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h3 class="pc-h3">Гипотезы</h3></div>
+      <div class="pc-body">
+        <div class="pc-item"><p>В&nbsp;процессе работы я&nbsp;сформулировала несколько гипотез:</p>
+          <ul>
+            <li>если вынести фильтры в&nbsp;боковую панель и&nbsp;сгруппировать параметры, то&nbsp;пользователям будет проще сузить выборку и&nbsp;доля применённых фильтров вырастет;</li>
+            <li>если дать возможность добавлять товар в&nbsp;корзину с&nbsp;выбором параметров прямо из&nbsp;каталога, то&nbsp;конверсия в&nbsp;корзину вырастет и&nbsp;путь клиента к&nbsp;чеку сократится;</li>
+            <li>если внедрить мгновенный переход между разделами каталога, то&nbsp;навигация станет непрерывной, что&nbsp;снизит долю уходов без&nbsp;результата;</li>
+            <li>если отобразить доступные цветовые вариации товара в&nbsp;каталоге, то&nbsp;это снизит когнитивную нагрузку при&nbsp;выборе и&nbsp;доля перехода в&nbsp;карточку вырастет.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="case-row">
-      <div class="case-row__aside reveal">
-        <h2 class="case-row__title">Каталог</h2>
-      </div>
-      <div class="case-gallery">
-        <button class="case-shot case-shot--wide reveal" type="button" data-lightbox style="--ratio: 1200 / 943">
-          <img class="image-3-2" src="assets/case-2/catalog-desktop.webp" width="1200" height="943" alt="" loading="lazy">
-        </button>
-      </div>
-      <div class="case-row__body reveal" style="--delay: 120ms">
-        <div class="case-block">
-          <h3>Гипотезы</h3>
-          <div class="case-text">
-            <p>В процессе работы я сформулировала несколько гипотез:</p>
-            <ul class="case-problems">
-              <li>если вынести фильтры в боковую панель и сгруппировать параметры, то пользователям будет проще сузить выборку и доля применённых фильтров вырастет;</li>
-              <li>если дать возможность добавлять товар в корзину с выбором параметров прямо из каталога, то конверсия в корзину вырастет и путь клиента к чеку сократится;</li>
-              <li>если внедрить мгновенный переход между разделами каталога, то навигация станет непрерывной, что снизит долю уходов без результата;</li>
-              <li>если отобразить доступные цветовые вариации товара в каталоге, то это снизит когнитивную нагрузку при выборе и доля перехода в карточку вырастет.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="case-gallery">
-        <button class="case-shot case-shot--wide reveal" type="button" data-lightbox style="--ratio: 1200 / 943">
-          <img class="image-3-2" src="assets/case-2/catalog-filter.webp" width="1200" height="943" alt="" loading="lazy">
-        </button>
-      </div>
-      </div>
+    <button class="case-shot pc-img reveal" type="button" data-lightbox>
+      <img class="image-3-2" src="assets/case-2/catalog-filter.webp" width="1200" height="943" alt="Фильтры в каталоге Minidino" loading="lazy">
+    </button>
+
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">Карточка товара</h2></div>
+      <div class="pc-body"><p>Карточку товара пересобрала под&nbsp;быстрое принятие решения о&nbsp;покупке и&nbsp;рост доверия к&nbsp;качеству.</p></div>
     </section>
 
-    <section class="case-row">
-      <div class="case-row__aside reveal">
-        <h2 class="case-row__title">Карточка товара</h2>
-      </div>
-      <div class="case-gallery">
-        <button class="case-shot case-shot--wide reveal" type="button" data-lightbox style="--ratio: 1200 / 943">
-          <img class="image-3-2" src="assets/case-2/detail-desktop.webp" width="1200" height="943" alt="" loading="lazy">
-        </button>
-      </div>
-      <div class="case-row__body reveal" style="--delay: 120ms">
-        <div class="case-block">
-          <h3>Гипотезы</h3>
-          <div class="case-text">
-            <p>В процессе работы я сформулировала несколько гипотез:</p>
-            <ul class="case-problems">
-              <li>если перенести критические параметры (цена, размеры, состав) в первый экран, то снизится когнитивная нагрузка: пользователи примут решение быстрее, а доля уходов сократится;</li>
-              <li>если выстроить вертикальную галерею с миниатюрами рядом с блоком покупки, пользователи смогут детально рассмотреть товар без потери контекста, что ускорит принятие решения;</li>
-              <li>если выводить сумму ежемесячного платежа по рассрочке под кнопкой покупки, это снизит психологический ценовой барьер, повысив конверсию в корзину;</li>
-              <li>если прозрачно показать состав и рекомендации по уходу, это повысит доверие к качеству вещи, что особенно важно для детской аудитории.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="case-gallery">
-        <button class="case-shot case-shot--wide reveal" type="button" data-lightbox style="--ratio: 1200 / 943">
-          <img class="image-3-2" src="assets/case-2/catalog-mobile.webp" width="1200" height="943" alt="" loading="lazy">
-        </button>
-      </div>
-      </div>
-      <div class="case-row__body reveal" style="--delay: 120ms">
-        <div class="case-block">
-          <h3>Процесс</h3>
-          <div class="case-text">
-            <p>Провела анализ пользовательских сценариев и сайтов конкурентов. Выявила слабые места текущей версии: что неудобно покупателю и какой информации ему не хватает на первом шаге выбора.</p>
-            <p>Выстроила новый интерфейс каталога и карточки товара, адаптировала его под мобильные устройства.</p>
-            <p>Собрала новые элементы в UI-kit в едином стиле сайта и приложения. После передачи макетов в разработку следила за точностью визуальной реализации.</p>
-          </div>
-        </div>
-        <div class="case-gallery__pair">
-          <button class="case-shot reveal" type="button" data-lightbox>
-            <img src="assets/case-2/element-2.webp" width="590" height="590" alt="" loading="lazy">
-          </button>
-          <button class="case-shot reveal" type="button" data-lightbox style="--delay: 120ms">
-            <img src="assets/case-2/element-1.webp" width="590" height="590" alt="" loading="lazy">
-          </button>
+    <button class="case-shot pc-img reveal" type="button" data-lightbox>
+      <img class="image-3-2" src="assets/case-2/detail-desktop.webp" width="1200" height="943" alt="Детальная страница товара Minidino" loading="lazy">
+    </button>
+
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h3 class="pc-h3">Гипотезы</h3></div>
+      <div class="pc-body">
+        <div class="pc-item"><p>В&nbsp;процессе работы я&nbsp;сформулировала несколько гипотез:</p>
+          <ul>
+            <li>если перенести критические параметры (цена, размеры, состав) в&nbsp;первый экран, то&nbsp;снизится когнитивная нагрузка: пользователи примут решение быстрее, а&nbsp;доля уходов сократится;</li>
+            <li>если выстроить вертикальную галерею с&nbsp;миниатюрами рядом с&nbsp;блоком покупки, пользователи смогут детально рассмотреть товар без&nbsp;потери контекста, что&nbsp;ускорит принятие решения;</li>
+            <li>если выводить сумму ежемесячного платежа по&nbsp;рассрочке под&nbsp;кнопкой покупки, это снизит психологический ценовой барьер, повысив конверсию в&nbsp;корзину;</li>
+            <li>если прозрачно показать состав и&nbsp;рекомендации по&nbsp;уходу, это повысит доверие к&nbsp;качеству вещи, что&nbsp;особенно важно для&nbsp;детской аудитории.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <div class="achievements">
-      <div class="achievements__item">
-        <p class="achievements__value">+14%</p>
-        <p class="achievements__desc">рост конверсии в добавление товара в корзину.</p>
+    <button class="case-shot pc-img reveal" type="button" data-lightbox>
+      <img class="image-3-2" src="assets/case-2/catalog-mobile.webp" width="1200" height="943" alt="Мобильная версия каталога Minidino" loading="lazy">
+    </button>
+
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h3 class="pc-h3">Процесс</h3></div>
+      <div class="pc-body">
+        <div class="pc-item">
+          <p>Провела анализ пользовательских сценариев и&nbsp;сайтов конкурентов. Выявила слабые места текущей версии: что&nbsp;неудобно покупателю и&nbsp;какой информации ему не&nbsp;хватает на&nbsp;первом шаге выбора.</p>
+          <p>Выстроила новый интерфейс каталога и&nbsp;карточки товара, адаптировала его под&nbsp;мобильные устройства.</p>
+          <p>Собрала новые элементы в&nbsp;UI-kit в&nbsp;едином стиле сайта и&nbsp;приложения. После передачи макетов в&nbsp;разработку следила за&nbsp;точностью визуальной реализации.</p>
+        </div>
       </div>
-      <div class="achievements__item">
-        <p class="achievements__value">+9%</p>
-        <p class="achievements__desc">количество переходов в карточку товара.</p>
-      </div>
-      <div class="achievements__item">
-        <p class="achievements__value">~ в 2 раза</p>
-        <p class="achievements__desc">сократилось время поиска товара через фильтры.</p>
-      </div>
-      <div class="achievements__item">
-        <p class="achievements__value">-12%</p>
-        <p class="achievements__desc">вопросов о товаре в поддержку покупателей.</p>
-      </div>
+    </section>
+
+    <div class="pc-pair reveal">
+      <button class="case-shot pc-img" type="button" data-lightbox><img src="assets/case-2/element-2.webp" width="590" height="590" alt="Компонент каталога Minidino" loading="lazy"></button>
+      <button class="case-shot pc-img" type="button" data-lightbox><img src="assets/case-2/element-1.webp" width="590" height="590" alt="Компонент каталога Minidino" loading="lazy"></button>
     </div>
 
+    <section class="pc-sec reveal">
+      <div class="pc-side"><h2 class="pc-h2">Результат</h2></div>
+      <div class="pc-body">
+        <div class="pc-stats">
+          <div class="pc-card"><span class="pc-stat">+14%</span><span class="pc-stat-cap">конверсия в&nbsp;добавление товара в&nbsp;корзину</span></div>
+          <div class="pc-card"><span class="pc-stat">+9%</span><span class="pc-stat-cap">переходов в&nbsp;карточку товара</span></div>
+          <div class="pc-card"><span class="pc-stat">в 2 раза</span><span class="pc-stat-cap">быстрее поиск товара через фильтры</span></div>
+          <div class="pc-card"><span class="pc-stat">−12%</span><span class="pc-stat-cap">вопросов о&nbsp;товаре в&nbsp;поддержку</span></div>
+        </div>
+      </div>
+    </section>
+
+    <a class="pc-next" href="case-iasmos.html">
+      <span class="pc-head">
+        <span class="pc-next-top"><span class="pc-next-kicker">Следующий кейс</span><span class="pc-eyebrow">IASMOS • E-commerce • B2B • 2026</span></span>
+        <span class="pc-title">CRM для менеджеров<svg class="icon pc-next-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </span>
+      <span class="pc-next-peek pc-cmp" aria-hidden="true">
+        <img class="cmp-after" src="assets/img/card-3-cover.webp" width="1500" height="1000" loading="lazy" alt="">
+      </span>
+    </a>
   </main>
 
-  <footer class="footer container" id="contacts">
-    <div class="contact reveal">
-      <div class="contact__intro">
-        <h2 class="contact__title">Открыта к сотрудничеству <span>и буду рада пообщаться</span></h2>
-      </div>
-
-      <ul class="contact__list">
-        <li>
-          <a class="contact__link" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">
-            Telegram <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-        </li>
-        <li>
-          <a class="contact__link" href="https://tomsk.hh.ru/resume/f0d37228ff0dd548300039ed1f62696d5a6b4d?hhtmFrom=profile" target="_blank" rel="noopener">
-            HeadHunter <img src="assets/icons/arrow-up-right.svg" width="16" height="16" alt="">
-          </a>
-        </li>
-        <li>
-          <button class="contact__link" type="button" data-copy-email="r.ekaterina2415@gmail.com" aria-label="Скопировать email">
-            Email <img src="assets/icons/mail.svg" width="16" height="16" alt="">
-          </button>
-        </li>
-      </ul>
+  <nav class="contact-bar contact-bar--home" aria-label="Навигация и контакты">
+    <a class="bar-btn" href="index.html#works-title" aria-label="Назад на главную"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></a>
+    <div class="nav-pill">
+      <a class="nav-opt" href="index.html#works-title">Проекты</a>
+      <a class="nav-opt" href="index.html#career-title">Опыт</a>
+      <a class="nav-opt" href="index.html#about-title">Обо мне</a>
+      <a href="assets/rastorgueva-ekaterina-cv.pdf" target="_blank" rel="noopener">CV</a>
     </div>
-  </footer>
+    <a class="nav-cta" href="https://t.me/r_ekaterina2415" target="_blank" rel="noopener">Telegram</a>
+  </nav>
 
   <dialog class="lightbox" aria-label="Просмотр изображения">
     <button class="lightbox__close" type="button" aria-label="Закрыть">
@@ -231,22 +158,6 @@
       </svg>
     </button>
     <img class="lightbox__image" src="" alt="">
-    <p class="lightbox__caption"></p>
   </dialog>
-
-  <div class="toast" role="status" aria-live="polite">
-    <svg class="toast__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <circle cx="10" cy="10" r="9" fill="#07BEB8"/>
-      <path d="M6 10.2l2.6 2.6L14 7.4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="toast__text">Email скопирован</span>
-    <button class="toast__close" type="button" aria-label="Закрыть уведомление">
-      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-      </svg>
-    </button>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>
